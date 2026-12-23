@@ -1,0 +1,50 @@
+[
+  {
+    "model": "base",
+    "reference_type": "original",
+    "final_score_mean": 0.6011721144,
+    "final_score_median": 0.6164009372,
+    "final_score_std": 0.1468227801,
+    "step_accuracy_mean": 0.4401205814,
+    "step_accuracy_median": 0.3902479986,
+    "step_accuracy_std": 0.1854258711,
+    "consistency_mean": 0.0814264416,
+    "n_problems": 11
+  },
+  {
+    "model": "base",
+    "reference_type": "teacher_style",
+    "final_score_mean": 0.7876209591,
+    "final_score_median": 0.8033803701,
+    "final_score_std": 0.0986371889,
+    "step_accuracy_mean": 0.4101797935,
+    "step_accuracy_median": 0.3683905229,
+    "step_accuracy_std": 0.1451312663,
+    "consistency_mean": 0.0446514263,
+    "n_problems": 11
+  },
+  {
+    "model": "finetuned",
+    "reference_type": "original",
+    "final_score_mean": 0.5423907186,
+    "final_score_median": 0.5904906938,
+    "final_score_std": 0.2118020727,
+    "step_accuracy_mean": 0.4656924911,
+    "step_accuracy_median": 0.4042809953,
+    "step_accuracy_std": 0.2124423549,
+    "consistency_mean": 0.058465287,
+    "n_problems": 11
+  },
+  {
+    "model": "finetuned",
+    "reference_type": "teacher_style",
+    "final_score_mean": 0.7405951214,
+    "final_score_median": 0.764176627,
+    "final_score_std": 0.0864860894,
+    "step_accuracy_mean": 0.5393849983,
+    "step_accuracy_median": 0.54102783,
+    "step_accuracy_std": 0.151567613,
+    "consistency_mean": 0.0391845559,
+    "n_problems": 11
+  }
+]

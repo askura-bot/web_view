@@ -1,0 +1,794 @@
+[
+ {
+  "model": "base",
+  "problem_id": "prob_0",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.42457449436187744,
+   0.45417146384716034,
+   0.6654508113861084
+  ],
+  "final_score_mean": 0.5147322565317154,
+  "final_score_std": 0.1072568792936711,
+  "step_accuracy_per_run": [
+   0.4509452680746714,
+   0.5003489901622136,
+   0.45177707473436984
+  ],
+  "step_accuracy": 0.4509452680746714
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_1",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.18722137808799744,
+   0.6896873712539673,
+   0.6789255440235138
+  ],
+  "final_score_mean": 0.5186114311218262,
+  "final_score_std": 0.23436933768258084,
+  "step_accuracy_per_run": [
+   0.23175137241681415,
+   0.23649830271800357,
+   0.23015618224938708
+  ],
+  "step_accuracy": 0.23175137241681415
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_2",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7495560050010681,
+   0.7347220182418823,
+   0.7455725371837616
+  ],
+  "final_score_mean": 0.7432835201422373,
+  "final_score_std": 0.006268518700895566,
+  "step_accuracy_per_run": [
+   0.7211946149667103,
+   0.7380723183353741,
+   0.7353558888037999
+  ],
+  "step_accuracy": 0.7211946149667103
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_3",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7897765636444092,
+   0.7639593482017517,
+   0.7773668766021729
+  ],
+  "final_score_mean": 0.7770342628161112,
+  "final_score_std": 0.010542457880752365,
+  "step_accuracy_per_run": [
+   0.39310744901498157,
+   0.36494027574857074,
+   0.24469714611768723
+  ],
+  "step_accuracy": 0.39310744901498157
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_4",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.23757025599479675,
+   0.2569068670272827,
+   0.3027811646461487
+  ],
+  "final_score_mean": 0.26575276255607605,
+  "final_score_std": 0.027347188186520942,
+  "step_accuracy_per_run": [
+   0.3268196076154709,
+   0.326846981048584,
+   0.1779816597700119
+  ],
+  "step_accuracy": 0.3268196076154709
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_5",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.42393389344215393,
+   0.5494913160800934,
+   0.5656896233558655
+  ],
+  "final_score_mean": 0.5130382776260376,
+  "final_score_std": 0.0633523993244241,
+  "step_accuracy_per_run": [
+   0.3830221130202214,
+   0.3220959953963757,
+   0.38674071642259755
+  ],
+  "step_accuracy": 0.3830221130202214
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_6",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.6328768134117126,
+   0.7023002505302429,
+   0.41681094467639923
+  ],
+  "final_score_mean": 0.583996002872785,
+  "final_score_std": 0.12156763869943428,
+  "step_accuracy_per_run": [
+   0.19078272581100464,
+   0.40203078587849933,
+   0.46221822996934253
+  ],
+  "step_accuracy": 0.19078272581100464
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_7",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.6743653565645218,
+   0.7841666340827942,
+   0.7727964520454407
+  ],
+  "final_score_mean": 0.7437761475642523,
+  "final_score_std": 0.049299855917956006,
+  "step_accuracy_per_run": [
+   0.6271575391292572,
+   0.89716537296772,
+   0.892221137881279
+  ],
+  "step_accuracy": 0.6271575391292572
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_8",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7824341654777527,
+   0.28472644090652466,
+   0.7820422053337097
+  ],
+  "final_score_mean": 0.616400937239329,
+  "final_score_std": 0.23452934009259657,
+  "step_accuracy_per_run": [
+   0.3720061480998993,
+   0.31252652406692505,
+   0.31252652406692505
+  ],
+  "step_accuracy": 0.3720061480998993
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_9",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.6916545778512955,
+   0.6832754611968994,
+   0.6450196802616119
+  ],
+  "final_score_mean": 0.673316573103269,
+  "final_score_std": 0.020299228348981787,
+  "step_accuracy_per_run": [
+   0.39024799863497417,
+   0.46243498524030047,
+   0.37836797336737316
+  ],
+  "step_accuracy": 0.39024799863497417
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_10",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.655099481344223,
+   0.6915010511875153,
+   0.64225272834301
+  ],
+  "final_score_mean": 0.6629510869582494,
+  "final_score_std": 0.02085801378827514,
+  "step_accuracy_per_run": [
+   0.7542915582656861,
+   0.29041749238967896,
+   0.29329004883766174
+  ],
+  "step_accuracy": 0.7542915582656861
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_0",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8433346314863726,
+   0.6570913412354209,
+   0.8840135931968689
+  ],
+  "final_score_mean": 0.7948131886395542,
+  "final_score_std": 0.09878992836912921,
+  "step_accuracy_per_run": [
+   0.3683905228972435,
+   0.36838360875844955,
+   0.3691931366920471
+  ],
+  "step_accuracy": 0.3683905228972435
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_1",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7500049471855164,
+   0.8722820281982422,
+   0.7878541350364685
+  ],
+  "final_score_mean": 0.8033803701400757,
+  "final_score_std": 0.05111241934936193,
+  "step_accuracy_per_run": [
+   0.2821580444773038,
+   0.3042792148060269,
+   0.32416546510325533
+  ],
+  "step_accuracy": 0.2821580444773038
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_2",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8522931592805045,
+   0.879058803830828,
+   0.851802762065615
+  ],
+  "final_score_mean": 0.8610515750589824,
+  "final_score_std": 0.012734607398431465,
+  "step_accuracy_per_run": [
+   0.5988222305973371,
+   0.6239486282070478,
+   0.5706165415545305
+  ],
+  "step_accuracy": 0.5988222305973371
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_3",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.6840648055076599,
+   0.6148729579789298,
+   0.6599517294338771
+  ],
+  "final_score_mean": 0.6529631643068222,
+  "final_score_std": 0.02867644762996367,
+  "step_accuracy_per_run": [
+   0.34204180751528057,
+   0.362237097961562,
+   0.291278675198555
+  ],
+  "step_accuracy": 0.34204180751528057
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_4",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.5559326795970693,
+   0.6161421379622292,
+   0.5173014490043416
+  ],
+  "final_score_mean": 0.56312542218788,
+  "final_score_std": 0.04067080941658867,
+  "step_accuracy_per_run": [
+   0.31257746616999305,
+   0.530381303280592,
+   0.49089624484380084
+  ],
+  "step_accuracy": 0.31257746616999305
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_5",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.64182049036026,
+   0.9060806632041931,
+   0.913680911064148
+  ],
+  "final_score_mean": 0.8205273548762003,
+  "final_score_std": 0.1264029232539664,
+  "step_accuracy_per_run": [
+   0.44836812416712435,
+   0.41984045902887973,
+   0.45081530908743533
+  ],
+  "step_accuracy": 0.44836812416712435
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_6",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7681835293769836,
+   0.7669884860515594,
+   0.8015168905258179
+  ],
+  "final_score_mean": 0.778896301984787,
+  "final_score_std": 0.016002610236966,
+  "step_accuracy_per_run": [
+   0.1914860059817632,
+   0.4065241316954295,
+   0.4667115757862727
+  ],
+  "step_accuracy": 0.1914860059817632
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_7",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8186814188957214,
+   0.9314848184585571,
+   0.9033849835395813
+  ],
+  "final_score_mean": 0.8845170736312866,
+  "final_score_std": 0.04794545690305345,
+  "step_accuracy_per_run": [
+   0.5760626018047332,
+   0.6979020953178405,
+   0.6761737644672394
+  ],
+  "step_accuracy": 0.5760626018047332
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_8",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7875585953394573,
+   0.8370346228281658,
+   0.9054946601390839
+  ],
+  "final_score_mean": 0.8433626261022357,
+  "final_score_std": 0.048354672743406504,
+  "step_accuracy_per_run": [
+   0.286572040617466,
+   0.4512933224439621,
+   0.7628277167677879
+  ],
+  "step_accuracy": 0.286572040617466
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_9",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7853310041957431,
+   0.7856941752963595,
+   0.7603132062488132
+  ],
+  "final_score_mean": 0.777112795246972,
+  "final_score_std": 0.011880028512658649,
+  "step_accuracy_per_run": [
+   0.482015959918499,
+   0.4935973485310872,
+   0.4745321199297905
+  ],
+  "step_accuracy": 0.482015959918499
+ },
+ {
+  "model": "base",
+  "problem_id": "prob_10",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8962218165397644,
+   0.8774848878383636,
+   0.8785353302955627
+  ],
+  "final_score_mean": 0.8840806782245636,
+  "final_score_std": 0.008595785286235707,
+  "step_accuracy_per_run": [
+   0.6234829248860478,
+   0.7622459094833444,
+   0.557376263042291
+  ],
+  "step_accuracy": 0.6234829248860478
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_0",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.43779316544532776,
+   0.4608628749847412,
+   0.448638379573822
+  ],
+  "final_score_mean": 0.449098140001297,
+  "final_score_std": 0.00942377876424774,
+  "step_accuracy_per_run": [
+   0.4469712257385254,
+   0.3732570131619771,
+   0.5148545940717061
+  ],
+  "step_accuracy": 0.4469712257385254
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_1",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7909317314624786,
+   0.5313467383384705,
+   0.4704620689153671
+  ],
+  "final_score_mean": 0.5975801795721054,
+  "final_score_std": 0.13896127207847495,
+  "step_accuracy_per_run": [
+   0.4170472115278244,
+   0.6145163466533025,
+   0.4573557396729787
+  ],
+  "step_accuracy": 0.4170472115278244
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_2",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.19445228576660156,
+   0.19445228576660156,
+   0.20556730031967163
+  ],
+  "final_score_mean": 0.1981572906176249,
+  "final_score_std": 0.005239668108975339,
+  "step_accuracy_per_run": [
+   0.8916876390576363,
+   0.8916876390576363,
+   0.7182880913217862
+  ],
+  "step_accuracy": 0.8916876390576363
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_3",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7181668281555176,
+   0.7846696972846985,
+   0.7648820579051971
+  ],
+  "final_score_mean": 0.7559061944484711,
+  "final_score_std": 0.02788168448042052,
+  "step_accuracy_per_run": [
+   0.40428099532922107,
+   0.3894050319989522,
+   0.4050930937131246
+  ],
+  "step_accuracy": 0.40428099532922107
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_4",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.2937568426132202,
+   0.3020763397216797,
+   0.7465706765651703
+  ],
+  "final_score_mean": 0.44746795296669006,
+  "final_score_std": 0.21152483377617243,
+  "step_accuracy_per_run": [
+   0.2828213915228844,
+   0.21207892298698425,
+   0.20449733287096022
+  ],
+  "step_accuracy": 0.2828213915228844
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_5",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.56780606508255,
+   0.43294328451156616,
+   0.43787138164043427
+  ],
+  "final_score_mean": 0.47954024374485016,
+  "final_score_std": 0.062445778867974505,
+  "step_accuracy_per_run": [
+   0.5098598765830199,
+   0.5096797736982505,
+   0.5050574148694674
+  ],
+  "step_accuracy": 0.5098598765830199
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_6",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.6797584593296051,
+   0.6755128353834152,
+   0.41620078682899475
+  ],
+  "final_score_mean": 0.5904906938473383,
+  "final_score_std": 0.1232537628824377,
+  "step_accuracy_per_run": [
+   0.38690469165643054,
+   0.5259972115357717,
+   0.4000004132588704
+  ],
+  "step_accuracy": 0.38690469165643054
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_7",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7407135963439941,
+   0.8106033205986023,
+   0.7788131535053253
+  ],
+  "final_score_mean": 0.7767100234826406,
+  "final_score_std": 0.028571089770553372,
+  "step_accuracy_per_run": [
+   0.8500536680221558,
+   0.898109182715416,
+   0.8844702988862991
+  ],
+  "step_accuracy": 0.8500536680221558
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_8",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7514251470565796,
+   0.7350563108921051,
+   0.7822494506835938
+  ],
+  "final_score_mean": 0.7562436362107595,
+  "final_score_std": 0.019565471101602422,
+  "step_accuracy_per_run": [
+   0.3147013783454895,
+   0.37449583411216736,
+   0.31579071283340454
+  ],
+  "step_accuracy": 0.3147013783454895
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_9",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.17684926092624664,
+   0.19127380847930908,
+   0.20386865735054016
+  ],
+  "final_score_mean": 0.19066390891869864,
+  "final_score_std": 0.011039049744393943,
+  "step_accuracy_per_run": [
+   0.3423942059278488,
+   0.3418443530797958,
+   0.3418443530797958
+  ],
+  "step_accuracy": 0.3423942059278488
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_10",
+  "reference_type": "original",
+  "final_score_per_run": [
+   0.7281249165534973,
+   0.7281249165534973,
+   0.7170690894126892
+  ],
+  "final_score_mean": 0.7244396408398946,
+  "final_score_std": 0.005211766895261127,
+  "step_accuracy_per_run": [
+   0.2758951187133789,
+   0.2758951187133789,
+   0.2758951187133789
+  ],
+  "step_accuracy": 0.2758951187133789
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_0",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.6837206835096532,
+   0.6868621761148626,
+   0.6296616115353324
+  ],
+  "final_score_mean": 0.6667481570532828,
+  "final_score_std": 0.02625549006447219,
+  "step_accuracy_per_run": [
+   0.3385889008641243,
+   0.34363300601641333,
+   0.4082383078833421
+  ],
+  "step_accuracy": 0.3385889008641243
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_1",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8161711692810059,
+   0.750717967748642,
+   0.739842414855957
+  ],
+  "final_score_mean": 0.7689105172952017,
+  "final_score_std": 0.033711979396775005,
+  "step_accuracy_per_run": [
+   0.6317333843972948,
+   0.6394014987680646,
+   0.694115018679036
+  ],
+  "step_accuracy": 0.6317333843972948
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_2",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7764751826013838,
+   0.7764751826013838,
+   0.7762190018381392
+  ],
+  "final_score_mean": 0.7763897890136356,
+  "final_score_std": 0.00012076476993321504,
+  "step_accuracy_per_run": [
+   0.7219356392820676,
+   0.7219356392820676,
+   0.6005385165413221
+  ],
+  "step_accuracy": 0.7219356392820676
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_3",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.6781973838806152,
+   0.663372380392892,
+   0.6167961018426078
+  ],
+  "final_score_mean": 0.652788622038705,
+  "final_score_std": 0.02616029197916314,
+  "step_accuracy_per_run": [
+   0.38391775957175667,
+   0.340730967266219,
+   0.31405729268278393
+  ],
+  "step_accuracy": 0.38391775957175667
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_4",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.5981919274610632,
+   0.5216591130284702,
+   0.7046187414842493
+  ],
+  "final_score_mean": 0.6081565939912609,
+  "final_score_std": 0.07502456195790244,
+  "step_accuracy_per_run": [
+   0.6670097278224096,
+   0.5706792109542422,
+   0.4592537096365779
+  ],
+  "step_accuracy": 0.6670097278224096
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_5",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7540415585041046,
+   0.6224112033843994,
+   0.6452089369297027
+  ],
+  "final_score_mean": 0.6738872329394022,
+  "final_score_std": 0.057436754166357545,
+  "step_accuracy_per_run": [
+   0.5410278300444284,
+   0.5399147729078928,
+   0.5422718445460001
+  ],
+  "step_accuracy": 0.5410278300444284
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_6",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.6787136197090149,
+   0.8119602799415588,
+   0.8018559813499451
+  ],
+  "final_score_mean": 0.764176627000173,
+  "final_score_std": 0.06057209711819198,
+  "step_accuracy_per_run": [
+   0.38107652962207794,
+   0.5270971357822418,
+   0.3946053783098857
+  ],
+  "step_accuracy": 0.38107652962207794
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_7",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8888243138790131,
+   0.9285217523574829,
+   0.9173210561275482
+  ],
+  "final_score_mean": 0.9115557074546814,
+  "final_score_std": 0.01671129537025322,
+  "step_accuracy_per_run": [
+   0.7320666114489237,
+   0.7689548929532369,
+   0.754837324221929
+  ],
+  "step_accuracy": 0.7320666114489237
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_8",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.6172078549861908,
+   0.838697075843811,
+   0.9014130532741547
+  ],
+  "final_score_mean": 0.7857726613680521,
+  "final_score_std": 0.12191224690783846,
+  "step_accuracy_per_run": [
+   0.49724232852458955,
+   0.3110411107540131,
+   0.8226884230971336
+  ],
+  "step_accuracy": 0.49724232852458955
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_9",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.7236181696256001,
+   0.7212601502736409,
+   0.7262876828511555
+  ],
+  "final_score_mean": 0.723722000916799,
+  "final_score_std": 0.0020537943190213842,
+  "step_accuracy_per_run": [
+   0.37384406725565594,
+   0.3624817083279292,
+   0.36355451742808026
+  ],
+  "step_accuracy": 0.37384406725565594
+ },
+ {
+  "model": "finetuned",
+  "problem_id": "prob_10",
+  "reference_type": "teacher_style",
+  "final_score_per_run": [
+   0.8222666919231415,
+   0.8222666919231415,
+   0.7987818956375122
+  ],
+  "final_score_mean": 0.8144384264945984,
+  "final_score_std": 0.011070839138902068,
+  "step_accuracy_per_run": [
+   0.664792202413082,
+   0.664792202413082,
+   0.6910849975215063
+  ],
+  "step_accuracy": 0.664792202413082
+ }
+]

@@ -1,0 +1,102 @@
+[
+    {
+        "reference_type": "original",
+        "metric": "final_score_mean",
+        "n_pairs": 11,
+        "base_mean": 0.6011721144119898,
+        "finetuned_mean": 0.542390718604579,
+        "delta_ft_minus_base": -0.05878139580741082,
+        "paired_ttest": {
+            "t_statistic": -0.8225875540176771,
+            "p_value": 0.42992080270985333
+        },
+        "wilcoxon": {
+            "statistic": 33.0,
+            "p_value": 1.0
+        },
+        "effect_size": {
+            "cohens_d": -0.24801947944480363
+        },
+        "confidence_interval": {
+            "mean_difference": -0.058781395807410736,
+            "lower_ci": -0.21800227282107662,
+            "upper_ci": 0.10043948120625515,
+            "confidence_level": 0.95
+        }
+    },
+    {
+        "reference_type": "original",
+        "metric": "step_accuracy",
+        "n_pairs": 11,
+        "base_mean": 0.44012058136815374,
+        "finetuned_mean": 0.46569249112949224,
+        "delta_ft_minus_base": 0.025571909761338496,
+        "paired_ttest": {
+            "t_statistic": 0.4256844062503182,
+            "p_value": 0.6793539795297454
+        },
+        "wilcoxon": {
+            "statistic": 24.0,
+            "p_value": 0.46484375
+        },
+        "effect_size": {
+            "cohens_d": 0.12834867769432043
+        },
+        "confidence_interval": {
+            "mean_difference": 0.025571909761338538,
+            "lower_ci": -0.10827787383791036,
+            "upper_ci": 0.15942169336058742,
+            "confidence_level": 0.95
+        }
+    },
+    {
+        "reference_type": "teacher_style",
+        "metric": "final_score_mean",
+        "n_pairs": 11,
+        "base_mean": 0.7876209591272144,
+        "finetuned_mean": 0.7405951214150721,
+        "delta_ft_minus_base": -0.047025837712142304,
+        "paired_ttest": {
+            "t_statistic": -2.602095605450341,
+            "p_value": 0.026396409300107775
+        },
+        "wilcoxon": {
+            "statistic": 8.0,
+            "p_value": 0.0244140625
+        },
+        "effect_size": {
+            "cohens_d": -0.7845613447192221
+        },
+        "confidence_interval": {
+            "mean_difference": -0.047025837712142506,
+            "lower_ci": -0.08729341890060871,
+            "upper_ci": -0.006758256523676301,
+            "confidence_level": 0.95
+        }
+    },
+    {
+        "reference_type": "teacher_style",
+        "metric": "step_accuracy",
+        "n_pairs": 11,
+        "base_mean": 0.4101797935484356,
+        "finetuned_mean": 0.5393849982951283,
+        "delta_ft_minus_base": 0.12920520474669273,
+        "paired_ttest": {
+            "t_statistic": 2.966675822500196,
+            "p_value": 0.014125897583569335
+        },
+        "wilcoxon": {
+            "statistic": 6.0,
+            "p_value": 0.013671875
+        },
+        "effect_size": {
+            "cohens_d": 0.894486416168377
+        },
+        "confidence_interval": {
+            "mean_difference": 0.12920520474669261,
+            "lower_ci": 0.03216489640266508,
+            "upper_ci": 0.22624551309072016,
+            "confidence_level": 0.95
+        }
+    }
+]
