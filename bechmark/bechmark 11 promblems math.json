@@ -1,0 +1,373 @@
+[
+  {
+    "problem_id": "prob_0",
+    "problem": "Solve the quadratic equation: 2x² - 5x - 12 = 0",
+    "original_solution": "The solutions are x = 4 and x = -1.5",
+    "original_solution_steps": [
+      "Identify the quadratic formula: x = (-b ± √(b² - 4ac)) / (2a)",
+      "Identify a, b, and c: a = 2, b = -5, c = -12",
+      "Plug into the formula: x = (5 ± √((-5)² - 4(2)(-12))) / (2(2))",
+      "Simplify: x = (5 ± √(25 + 96)) / 4 = (5 ± √121) / 4 = (5 ± 11) / 4",
+      "Calculate the two solutions: x = 16/4 = 4 or x = -6/4 = -1.5"
+    ],
+    "teacher_style_solution": [
+      "Identify the quadratic formula: x = (-b ± √(b² - 4ac)) / (2a)",
+      "Identify a, b, and c: a = 2, b = -5, c = -12",
+      "Plug into the formula: x = (5 ± √(25 + 96)) / 4 = (5 ± √121) / 4 = (5 ± 11) / 4",
+      "Calculate the two solutions: x = 16/4 = 4 or x = -6/4 = -1.5"
+    ],
+    "teacher_style_final_answer": "4 and -1.5",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_substring_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "-1.5",
+    "_reasoning_qc_details": {
+      "n_steps": 4,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Alright, so I need to solve the quadratic equation 2x² - 5x - 12 = 0. Hmm, I remember quadratic equations can be solved using the quadratic formula. Let me recall what that is. It's x equals negative b plus or minus the square root of b squared minus four a c, all over 2a. Okay, so I need to identify a, b, and c from the given equation.\n\nLooking at the equation 2x² - 5x - 12 = 0, the coefficient of x² is 2, so a is 2. The coefficient of x is -5, so b is -5. The constant term is -12, so c is -12. Got that down.\n\nNow, plugging these into the quadratic formula: x equals negative (-5) plus or minus the square root of (-5) squared minus four times 2 times (-12), all over 2 times 2. Let me compute each part step by step. \n\nFirst, negative b is -(-5), which is 5. Then, b squared is (-5)², which is 25. Next, four a c is 4*2*(-12). Wait, that would be 4*2=8, and 8*(-12)=-96. But since it's minus four a c, it becomes -(-96), which is +96. So inside the square root, we have 25 + 96, which equals 121. The square root of 121 is 11.\n\nSo now, the formula becomes x equals (5 plus or minus 11) divided by 4. Let's calculate both possibilities. \n\nFirst, 5 plus 11 is 16. Divided by 4 is 4. So one solution is 4. \n\nSecond, 5 minus 11 is -6. Divided by 4 is -1.5. So the other solution is -1.5.\n\nWait, let me double-check my calculations to make sure I didn't make any mistakes. Starting from the discriminant: b² - 4ac is 25 - (4*2*(-12)) which is 25 + 96, yes that's 121. Square root is 11. Then, (5 ±11)/4 gives 16/4=4 and -6/4=-1.5. Yep, that seems correct.\n\nI think I've got it. The solutions are x=4 and x=-1.5.\n</think>\n\nIdentify the quadratic formula: x = (-b ± √(b² - 4ac)) / (2a)\n\nIdentify a, b, and c: a = 2, b = -5, c = -12\n\nPlug into the formula: x = (5 ± √(25 + 96)) / 4 = (5 ± √121) / 4 = (5 ± 11) / 4\n\nCalculate the two solutions: x = 16/4 = 4 or x = -6/4 = -1.5\n\nFinal Answer: 4 and -1.5"
+  },
+  {
+    "problem_id": "prob_1",
+    "problem": "Solve the system of equations: 3x + 2y = 14 and x - y = 1",
+    "original_solution": "The solution is x = 3.2 and y = 2.2",
+    "original_solution_steps": [
+      "From the second equation, express x in terms of y: x = y + 1",
+      "Substitute this into the first equation: 3(y + 1) + 2y = 14",
+      "Simplify: 3y + 3 + 2y = 14 -> 5y + 3 = 14",
+      "Solve for y: 5y = 11, so y = 11/5 = 2.2",
+      "Substitute back to find x: x = 2.2 + 1 = 3.2"
+    ],
+    "teacher_style_solution": [
+      "Identify the second equation: x - y = 1",
+      "Express x in terms of y: x = y + 1",
+      "Substitute x into the first equation: 3(y + 1) + 2y = 14",
+      "Simplify: 3y + 3 + 2y = 14 → 5y + 3 = 14",
+      "Solve for y: 5y = 11 → y = 11/5 = 2.2",
+      "Substitute y back to find x: x = 2.2 + 1 = 3.2"
+    ],
+    "teacher_style_final_answer": "x = 3.2 and y = 2.2",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_substring_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "3.2",
+    "_reasoning_qc_details": {
+      "n_steps": 6,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Alright, so I have this system of equations to solve: 3x + 2y = 14 and x - y = 1. I need to find the values of x and y that satisfy both equations. Let me think about how to approach this.\n\nFirst, looking at the second equation, x - y = 1. Maybe I can solve this equation for one variable in terms of the other. That way, I can substitute it into the first equation. Let's try that.\n\nFrom the second equation, if I add y to both sides, I get x = y + 1. Okay, so x is expressed in terms of y. That seems manageable.\n\nNow, I can take this expression for x and plug it into the first equation, which is 3x + 2y = 14. Substituting x with (y + 1), the equation becomes 3(y + 1) + 2y = 14. Let me write that down.\n\nExpanding the equation, I multiply 3 by both y and 1, which gives me 3y + 3. So now the equation is 3y + 3 + 2y = 14. Combining like terms, 3y and 2y make 5y, so the equation simplifies to 5y + 3 = 14.\n\nTo solve for y, I'll subtract 3 from both sides. That gives me 5y = 11. Then, dividing both sides by 5, I find y = 11/5, which is 2.2. Okay, so y is 2.2.\n\nNow that I have y, I can substitute it back into the expression I had for x. Since x = y + 1, plugging in y = 2.2 gives me x = 2.2 + 1, which is 3.2. So, x is 3.2.\n\nLet me double-check these values in both original equations to make sure they work.\n\nFirst equation: 3x + 2y. Plugging in x = 3.2 and y = 2.2, we get 3*(3.2) + 2*(2.2). Calculating that, 3*3.2 is 9.6, and 2*2.2 is 4.4. Adding them together, 9.6 + 4.4 equals 14, which matches the first equation.\n\nSecond equation: x - y. Plugging in x = 3.2 and y = 2.2, we get 3.2 - 2.2, which is 1. That matches the second equation.\n\nSo both equations are satisfied with x = 3.2 and y = 2.2. I think that's the correct solution.\n</think>\n\nIdentify the second equation: x - y = 1  \nExpress x in terms of y: x = y + 1  \nSubstitute x into the first equation: 3(y + 1) + 2y = 14  \nSimplify: 3y + 3 + 2y = 14 → 5y + 3 = 14  \nSolve for y: 5y = 11 → y = 11/5 = 2.2  \nSubstitute y back to find x: x = 2.2 + 1 = 3.2  \n\nFinal Answer: x = 3.2 and y = 2.2"
+  },
+  {
+    "problem_id": "prob_2",
+    "problem": "Solve the inequality 3(2x − 1) ≤ 5x + 7.",
+    "original_solution": "The solution set is x ≤ 10.",
+    "original_solution_steps": [
+      "Expand: 3(2x − 1) = 6x − 3",
+      "Set inequality: 6x − 3 ≤ 5x + 7",
+      "Subtract 5x: x − 3 ≤ 7",
+      "Add 3: x ≤ 10"
+    ],
+    "teacher_style_solution": [
+      "Identify the inequality to solve: 3(2x − 1) ≤ 5x + 7.",
+      "Expand the left side: 6x − 3 ≤ 5x + 7.",
+      "Subtract 5x from both sides: x − 3 ≤ 7.",
+      "Add 3 to both sides: x ≤ 10."
+    ],
+    "teacher_style_final_answer": "x ≤ 10.",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_solution_step|cmp:no_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "Add 3: x ≤ 10",
+    "_reasoning_qc_details": {
+      "n_steps": 4,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I have this inequality to solve: 3(2x - 1) ≤ 5x + 7. Hmm, let me think about how to approach this. I remember that solving inequalities is similar to solving equations, but I have to be careful with the direction of the inequality, especially when multiplying or dividing by negative numbers. \n\nFirst, I should probably expand the left side. The expression is 3 times (2x - 1). So, 3 times 2x is 6x, and 3 times -1 is -3. So, expanding that, I get 6x - 3. So the inequality now looks like 6x - 3 ≤ 5x + 7.\n\nNext, I want to get all the x terms on one side and the constants on the other. Maybe I can subtract 5x from both sides to start moving the x terms to the left. Subtracting 5x from both sides gives me 6x - 3 - 5x ≤ 7. Simplifying that, 6x minus 5x is x, so now I have x - 3 ≤ 7.\n\nNow, I need to isolate x. I can add 3 to both sides to get rid of the -3 on the left. Adding 3 to both sides gives me x - 3 + 3 ≤ 7 + 3. That simplifies to x ≤ 10.\n\nWait, let me double-check that. Starting from 6x - 3 ≤ 5x + 7. Subtracting 5x: x - 3 ≤ 7. Adding 3: x ≤ 10. Yeah, that seems right. So, the solution set is all x values less than or equal to 10.\n\nI should make sure I didn't make any mistakes with the inequality signs. Since I didn't multiply or divide by a negative number, the direction of the inequality stays the same. So, x ≤ 10 is correct.\n\nAlright, I think that's it. The solution is x ≤ 10.\n</think>\n\nIdentify the inequality to solve: 3(2x − 1) ≤ 5x + 7.\n\nExpand the left side: 6x − 3 ≤ 5x + 7.\n\nSubtract 5x from both sides: x − 3 ≤ 7.\n\nAdd 3 to both sides: x ≤ 10.\n\nFinal Answer: x ≤ 10."
+  },
+  {
+    "problem_id": "prob_3",
+    "problem": "Find the area of a triangle with base 12 units and height 7 units.",
+    "original_solution": "The area is 42 square units.",
+    "original_solution_steps": [
+      "Use area formula: A = (1/2) * base * height",
+      "A = (1/2) * 12 * 7 = 6 * 7 = 42"
+    ],
+    "teacher_style_solution": [
+      "To find the area of the triangle with a base of 12 units and a height of 7 units, follow these steps:",
+      "1. Identify the area formula for a triangle: A = (1/2) * base * height.\n2. Plug the given values into the formula: A = (1/2) * 12 * 7.\n3. Calculate half of the base: (1/2) * 12 = 6.\n4. Multiply the result by the height: 6 * 7 = 42.\n5. The area of the triangle is 42 square units."
+    ],
+    "teacher_style_final_answer": "42",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_string_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "42",
+    "_reasoning_qc_details": {
+      "n_steps": 2,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I need to find the area of a triangle where the base is 12 units and the height is 7 units. I remember that the formula for the area of a triangle is something like half of the base multiplied by the height. Let me try to recall the exact formula. I think it's A equals one half times base times height. So, A = (1/2) * b * h.\n\nAlright, so plugging in the given values, the base is 12 and the height is 7. That means I substitute b with 12 and h with 7. So, A = (1/2) * 12 * 7. Now, let me compute that step by step. First, I'll calculate half of 12. Half of 12 is 6. Then, I'll multiply that result by 7. So, 6 multiplied by 7 is 42. Therefore, the area of the triangle is 42 square units.\n\nWait, let me double-check to make sure I didn't make any mistakes. The formula is correct, right? Yes, A = (1/2) * base * height is the standard formula for the area of a triangle. Plugging in 12 for the base and 7 for the height, that gives (1/2) * 12 * 7. Calculating that, half of 12 is indeed 6, and 6 times 7 is 42. So, the area is definitely 42 square units. I don't think I made any errors here. It seems straightforward enough.\n\nI guess another way to look at it is by breaking down the multiplication. 12 times 7 is 84, and then taking half of that would also give 42. So, both methods confirm the same result. That makes me more confident that the answer is correct. There's no need to complicate it further. The problem was pretty straightforward once I recalled the formula correctly.\n\nI wonder if there's another method to calculate the area that doesn't involve the base and height. Maybe using Heron's formula? But that requires knowing all three sides, which we don't have here. So, no, Heron's formula isn't applicable in this case. The standard base and height method is the way to go.\n\nAlso, just to make sure, the units are consistent. The base is in units, and the height is in units, so the area will be in square units, which is what the problem is asking for. So, the units check out as well.\n\nIn summary, using the area formula for a triangle, plugging in the given base and height values, and performing the multiplication step by step leads me to the conclusion that the area is 42 square units. I don't see any mistakes in my calculations, and both multiplication orders confirm the same result. So, I'm confident that the final answer is correct.\n</think>\n\nTo find the area of the triangle with a base of 12 units and a height of 7 units, follow these steps:\n\n1. Identify the area formula for a triangle: A = (1/2) * base * height.\n2. Plug the given values into the formula: A = (1/2) * 12 * 7.\n3. Calculate half of the base: (1/2) * 12 = 6.\n4. Multiply the result by the height: 6 * 7 = 42.\n5. The area of the triangle is 42 square units.\n\nFinal Answer: 42"
+  },
+  {
+    "problem_id": "prob_4",
+    "problem": "How many distinct permutations are there of the letters in the word 'MISSISSIPPI'?",
+    "original_solution": "There are 34,650 distinct permutations.",
+    "original_solution_steps": [
+      "Total letters = 11. Multiplicities: M=1, I=4, S=4, P=2.",
+      "Count permutations: 11! / (4! 4! 2! 1!) = 39,916,800 / 1,152 = 34,650"
+    ],
+    "teacher_style_solution": [
+      "Identify the total number of letters in 'MISSISSIPPI': 11.",
+      "Determine the multiplicities of each letter: M=1, I=4, S=4, P=2.",
+      "Apply the permutation formula for multiset: 11! / (4! 4! 2! 1!).",
+      "Calculate the denominator: 4! = 24, so 24 * 24 = 576; 2! = 2, so 576 * 2 = 1,152.",
+      "Calculate the numerator: 11! = 39,916,800.",
+      "Divide the numerator by the denominator: 39,916,800 / 1,152 = 34,650.",
+      "Final Answer: 34,650"
+    ],
+    "teacher_style_final_answer": "34,650",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_string_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "34,650",
+    "_reasoning_qc_details": {
+      "n_steps": 7,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Alright, so I need to figure out how many distinct permutations there are of the letters in the word 'MISSISSIPPI'. Hmm, okay, let's break this down step by step.\n\nFirst, I should probably count how many letters are in 'MISSISSIPPI'. Let me see: M, I, S, S, I, S, S, I, P, P, I. That's 11 letters in total. Okay, so total letters = 11.\n\nNow, I need to consider the multiplicities of each letter because some letters repeat. Let's list them out:\n\n- M appears once.\n- I appears four times.\n- S appears four times.\n- P appears twice.\n\nSo, the multiplicities are: M=1, I=4, S=4, P=2.\n\nNext, I remember that the formula for finding the number of distinct permutations when there are repeating elements is given by the multinomial coefficient. The formula is:\n\nNumber of permutations = n! / (k1! * k2! * ... * km!)\n\nWhere n is the total number of items, and k1, k2, ..., km are the frequencies of each distinct item.\n\nApplying this to our problem, n is 11. The frequencies are 1 for M, 4 for I, 4 for S, and 2 for P. So, plugging these into the formula, we get:\n\n11! / (4! * 4! * 2! * 1!)\n\nNow, I need to calculate this. Let's compute the denominator first because that's where the repetition factors come into play.\n\nCalculating 4! is 4 × 3 × 2 × 1 = 24. So, 4! is 24. Since we have two 4! terms in the denominator, that's 24 * 24 = 576.\n\nThen, 2! is 2 × 1 = 2. So, the denominator becomes 576 * 2 = 1,152.\n\nNow, the numerator is 11!. Let me compute 11!:\n\n11! = 11 × 10 × 9 × 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1.\n\nCalculating step by step:\n\n11 × 10 = 110\n\n110 × 9 = 990\n\n990 × 8 = 7,920\n\n7,920 × 7 = 55,440\n\n55,440 × 6 = 332,640\n\n332,640 × 5 = 1,663,200\n\n1,663,200 × 4 = 6,652,800\n\n6,652,800 × 3 = 19,958,400\n\n19,958,400 × 2 = 39,916,800\n\n39,916,800 × 1 = 39,916,800\n\nSo, 11! is 39,916,800.\n\nNow, divide the numerator by the denominator:\n\n39,916,800 / 1,152.\n\nLet me do this division step by step.\n\nFirst, let's see how many times 1,152 goes into 39,916,800.\n\nDividing 39,916,800 by 1,152:\n\n1,152 × 34,650 = 39,916,800.\n\nWait, how did I get that? Let me check:\n\n1,152 × 30,000 = 34,560,000\n\nSubtract that from 39,916,800: 39,916,800 - 34,560,000 = 5,356,800.\n\nNow, 1,152 × 3,000 = 3,456,000\n\nSubtract that: 5,356,800 - 3,456,000 = 1,900,800.\n\n1,152 × 1,650 = 1,900,800.\n\nSo, adding up the multipliers: 30,000 + 3,000 + 1,650 = 34,650.\n\nTherefore, 39,916,800 / 1,152 = 34,650.\n\nSo, the number of distinct permutations is 34,650.\n</think>\n\nFinal Answer: 34,650\n\nIdentify the total number of letters in 'MISSISSIPPI': 11.\n\nDetermine the multiplicities of each letter: M=1, I=4, S=4, P=2.\n\nApply the permutation formula for multiset: 11! / (4! 4! 2! 1!).\n\nCalculate the denominator: 4! = 24, so 24 * 24 = 576; 2! = 2, so 576 * 2 = 1,152.\n\nCalculate the numerator: 11! = 39,916,800.\n\nDivide the numerator by the denominator: 39,916,800 / 1,152 = 34,650.\n\nFinal Answer: 34,650"
+  },
+  {
+    "problem_id": "prob_5",
+    "problem": "Solve for x > 9: log10(x) + log10(x − 9) = 2.",
+    "original_solution": "x = (9 + √481) / 2 ≈ 15.466.",
+    "original_solution_steps": [
+      "Combine logs: log10[x(x−9)] = 2 ⇒ x(x−9) = 100",
+      "Form quadratic: x^2 − 9x − 100 = 0",
+      "Solve: x = [9 ± √(81 + 400)]/2 = [9 ± √481]/2",
+      "Domain requires x > 9 ⇒ x = (9 + √481)/2"
+    ],
+    "teacher_style_solution": [
+      "Combine the logarithms into a single log: log10[x(x−9)] = 2.",
+      "Convert the log equation to its exponential form: x(x−9) = 10² = 100.",
+      "Form the quadratic equation: x² − 9x − 100 = 0.",
+      "Solve the quadratic equation using the quadratic formula: x = [9 ± √(81 + 400)] / 2 = [9 ± √481]/2.",
+      "Since x > 9, select the positive root: x = (9 + √481)/2."
+    ],
+    "teacher_style_final_answer": "(9 + √481)/2.",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_substring_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "(9 + √481)/2",
+    "_reasoning_qc_details": {
+      "n_steps": 5,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I need to solve the equation log10(x) + log10(x - 9) = 2 for x where x > 9. Hmm, let me think about how to approach this. I remember that when you have logs added together, you can combine them into a single log. So, log10(x) + log10(x - 9) is the same as log10(x(x - 9)). That makes sense because log rules say that log a + log b = log(ab).\n\nSo, if I rewrite the equation, it becomes log10[x(x - 9)] = 2. To get rid of the log, I can rewrite this as an exponential equation. Since log10 of something equals 2, that something must be 10^2, which is 100. So, x(x - 9) = 100.\n\nNow, I need to form a quadratic equation from this. Let me expand x(x - 9). That would be x^2 - 9x. So, the equation is x^2 - 9x = 100. To make it a standard quadratic equation, I should subtract 100 from both sides. That gives me x^2 - 9x - 100 = 0.\n\nAlright, now I have a quadratic equation. I can solve for x using the quadratic formula. The quadratic formula is x = [-b ± √(b² - 4ac)] / (2a). In this equation, a is 1, b is -9, and c is -100. Plugging these into the formula, I get x = [9 ± √(81 + 400)] / 2. Wait, because b is -9, so -b is 9, and the discriminant is b² - 4ac, which is 81 - 4*1*(-100) = 81 + 400 = 481.\n\nSo, the solutions are x = [9 ± √481]/2. Now, since we're looking for x > 9, we can discard the negative root because √481 is a positive number, and adding it to 9 will give a larger value, while subtracting it would give a smaller value. So, the solution we want is x = (9 + √481)/2.\n\nLet me check if that makes sense. If I plug x = (9 + √481)/2 back into the original equation, does it satisfy? Well, log10[(9 + √481)/2] + log10[(9 + √481)/2 - 9] should equal 2. Simplifying the second term, (9 + √481)/2 - 9 is (9 + √481 - 18)/2 = (√481 - 9)/2. So, the product inside the logs is [(9 + √481)/2] * [(√481 - 9)/2] = [(√481)^2 - 9^2]/4 = (481 - 81)/4 = 400/4 = 100. So, log10(100) is 2, which matches the original equation. That checks out.\n\nSo, the final answer is x = (9 + √481)/2, which is approximately 15.466.\n</think>\n\nCombine the logarithms into a single log: log10[x(x−9)] = 2.\n\nConvert the log equation to its exponential form: x(x−9) = 10² = 100.\n\nForm the quadratic equation: x² − 9x − 100 = 0.\n\nSolve the quadratic equation using the quadratic formula: x = [9 ± √(81 + 400)] / 2 = [9 ± √481]/2.\n\nSince x > 9, select the positive root: x = (9 + √481)/2.\n\nFinal Answer: (9 + √481)/2."
+  },
+  {
+    "problem_id": "prob_6",
+    "problem": "Find all real solutions to the equation x⁴ − 5x² + 4 = 0.",
+    "original_solution": "The real solutions are x = ±1 and x = ±2.",
+    "original_solution_steps": [
+      "Let y = x² → equation becomes y² − 5y + 4 = 0.",
+      "Factorize: (y − 4)(y − 1) = 0 → y = 4 or y = 1.",
+      "Then x = ±√4 = ±2 and x = ±√1 = ±1."
+    ],
+    "teacher_style_solution": [
+      "Let y = x². The equation becomes y² − 5y + 4 = 0.", 
+      "Factorize: (y − 4)(y − 1) = 0 → y = 4 or y = 1.", 
+      "Then x = ±√4 = ±2 and x = ±√1 = ±1."
+    ],
+    "teacher_style_final_answer": "x = ±1 and x = ±2.",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:numeric_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "±1.",
+    "_reasoning_qc_details": {
+      "n_steps": 1,
+      "has_min_2_steps": false,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I have this equation: x⁴ - 5x² + 4 = 0. I need to find all the real solutions. Hmm, quartic equation, that's a fourth-degree polynomial. That might be a bit tricky, but maybe I can simplify it somehow.\n\nFirst, I remember that sometimes substituting a variable can make the equation easier to solve. Let me try letting y equal x squared. So, y = x². That should simplify the equation because x⁴ is (x²)², which is y². So substituting, the equation becomes y² - 5y + 4 = 0. That looks like a quadratic equation in terms of y, which I can solve more easily.\n\nNow, I need to factorize this quadratic equation. Let me think about two numbers that multiply to 4 and add up to -5. Hmm, the factors of 4 are 1 and 4, 2 and 2. Since the middle term is -5y, the signs must both be negative because they add up to -5 and multiply to +4. So, the factors would be (y - 4) and (y - 1). Let me check: (y - 4)(y - 1) = y² - 5y + 4. Yes, that's correct.\n\nSo, setting each factor equal to zero gives me the solutions for y. So, y - 4 = 0 → y = 4, and y - 1 = 0 → y = 1. That means the solutions for y are 4 and 1.\n\nBut remember, y was defined as x squared. So now I need to solve for x. If y = 4, then x² = 4. Taking the square root of both sides, x = ±√4, which is x = ±2. Similarly, if y = 1, then x² = 1. Taking the square root again, x = ±√1, which is x = ±1.\n\nSo, putting it all together, the real solutions for x are ±1 and ±2. Let me just make sure I didn't miss any steps. I substituted y = x², solved the quadratic, found y = 4 and y = 1, then solved for x in each case. That seems right. I don't think I made any mistakes here.\n</think>\n\nLet y = x². The equation becomes y² − 5y + 4 = 0. Factorize: (y − 4)(y − 1) = 0 → y = 4 or y = 1. Then x = ±√4 = ±2 and x = ±√1 = ±1.\n\nFinal Answer: x = ±1 and x = ±2."
+  },
+  {
+    "problem_id": "prob_7",
+    "problem": "Simplify: (2x³y²)² ÷ (4x²y³).",
+    "original_solution": "Result = x⁴y.",
+    "original_solution_steps": [
+      "(2x³y²)² = 4x⁶y⁴",
+      "Divide by 4x²y³: (4x⁶y⁴)/(4x²y³) = x⁶⁻²y⁴⁻³ = x⁴y"
+    ],
+    "teacher_style_solution": [
+      "Identify the numerator: (2x³y²)² = 4x⁶y⁴",
+      "Divide the coefficients: 4 ÷ 4 = 1",
+      "Simplify the x terms: x⁶ ÷ x² = x⁴",
+      "Simplify the y terms: y⁴ ÷ y³ = y",
+      "Combine the results: 1 × x⁴ × y = x⁴y"
+    ],
+    "teacher_style_final_answer": "x⁴y",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_string_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "x⁴y",
+    "_reasoning_qc_details": {
+      "n_steps": 5,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I have this problem to simplify (2x³y²)² divided by (4x²y³). Hmm, let me try to figure this out step by step. First, I think I need to handle the numerator and the denominator separately before I can divide them.\n\nAlright, starting with the numerator: (2x³y²) squared. I remember that when you square a product, you square each factor. So, 2 squared is 4. Then, (x³) squared would be x^(3*2) which is x⁶. Similarly, (y²) squared is y^(2*2) which is y⁴. So putting that together, the numerator becomes 4x⁶y⁴. That makes sense.\n\nNow, moving on to the denominator: 4x²y³. I don't think I need to do anything with that yet, but maybe I should keep it in mind. So, the expression now is (4x⁶y⁴) divided by (4x²y³). \n\nI think the next step is to divide the coefficients and the variables separately. Starting with the coefficients: 4 divided by 4 is 1. That's straightforward.\n\nNow for the variables. For the x terms: x⁶ divided by x². I recall that when you divide exponents with the same base, you subtract the exponents. So, 6 - 2 is 4, which gives me x⁴. \n\nSimilarly, for the y terms: y⁴ divided by y³. Subtracting the exponents here gives 4 - 3 = 1, so that's y¹ or just y.\n\nPutting it all together, the coefficients give me 1, the x terms give me x⁴, and the y terms give me y. So, multiplying those together, I get x⁴y. \n\nWait, let me double-check that. Did I handle the exponents correctly? Yes, for x⁶ divided by x², it's x^(6-2) which is x⁴. And y⁴ divided by y³ is y^(4-3) which is y. The coefficients 4 divided by 4 are indeed 1, so they don't affect the final answer. \n\nSo, combining everything, the simplified form is x⁴y. That matches the reference solution, so I think I did it right!\n</think>\n\nIdentify the numerator: (2x³y²)² = 4x⁶y⁴  \nDivide the coefficients: 4 ÷ 4 = 1  \nSimplify the x terms: x⁶ ÷ x² = x⁴  \nSimplify the y terms: y⁴ ÷ y³ = y  \nCombine the results: 1 × x⁴ × y = x⁴y  \n\nFinal Answer: x⁴y"
+  },
+  {
+    "problem_id": "prob_8",
+    "problem": "A right triangle has legs 6 and 8. Find the hypotenuse.",
+    "original_solution": "The hypotenuse is 10 units.",
+    "original_solution_steps": [
+      "Use Pythagoras: c = √(6² + 8²) = √100 = 10"
+    ],
+    "teacher_style_solution": [
+      "Identify the Pythagorean theorem: c² = a² + b²",
+      "Plug into the formula: c² = 6² + 8²",
+      "Calculate the squares: c² = 36 + 64",
+      "Simplify: c² = 100",
+      "Calculate the square root: c = √100"
+    ],
+    "teacher_style_final_answer": "10",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_string_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "10",
+    "_reasoning_qc_details": {
+      "n_steps": 5,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I have this problem about a right triangle with legs measuring 6 and 8 units. I need to find the hypotenuse. Hmm, I remember that in a right triangle, the hypotenuse can be found using the Pythagorean theorem. But wait, what exactly is the Pythagorean theorem again? It's something about the squares of the legs adding up to the square of the hypotenuse. Let me try to recall the exact formula.\n\nI think it's c squared equals a squared plus b squared, where c is the hypotenuse and a and b are the legs. So, in this case, a is 6 and b is 8. That means I need to square both 6 and 8, add them together, and then take the square root of the result to find c.\n\nAlright, let me write that down. So, c² = 6² + 8². Calculating each square, 6 squared is 36 and 8 squared is 64. Adding those together, 36 plus 64 is 100. So, c² equals 100. To find c, I take the square root of 100, which is 10. Therefore, the hypotenuse is 10 units long.\n\nWait, let me double-check my calculations to make sure I didn't make any mistakes. 6 squared is definitely 36, and 8 squared is 64. Adding them gives 100, and the square root of 100 is 10. Yep, that seems correct. I don't think I missed anything here. The reference solution says the hypotenuse is 10 units, and my calculations match that. So, I'm confident that the answer is right.\n</think>\n\nIdentify the Pythagorean theorem: c² = a² + b²  \nPlug into the formula: c² = 6² + 8²  \nCalculate the squares: c² = 36 + 64  \nSimplify: c² = 100  \nCalculate the square root: c = √100  \nFinal Answer: 10"
+  },
+  {
+    "problem_id": "prob_9",
+    "problem": "Find the sum of the first 20 terms of the arithmetic sequence 3, 7, 11, ...",
+    "original_solution": "The sum is 820.",
+    "original_solution_steps": [
+      "Common difference d = 4; n = 20; a₁ = 3; a₂₀ = 3 + 19×4 = 79",
+      "Sₙ = n(a₁ + aₙ)/2 = 20(3 + 79)/2 = 20×82/2 = 820"
+    ],
+    "teacher_style_solution": [
+      "Identify the formula for the sum of the first n terms of an arithmetic sequence: Sₙ = n(a₁ + aₙ)/2.",
+      "Calculate the 20th term (a₂₀) using the formula for the nth term of an arithmetic sequence: aₙ = a₁ + (n - 1)d.",
+      "Plug into the formula: S₂₀ = 20(3 + 79)/2.",
+      "Simplify: 20 × 82 / 2 = 820."
+    ],
+    "teacher_style_final_answer": "820",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:normalized_string_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "820",
+    "_reasoning_qc_details": {
+      "n_steps": 4,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Okay, so I need to find the sum of the first 20 terms of the arithmetic sequence 3, 7, 11, and so on. Hmm, arithmetic sequences have a common difference between consecutive terms. Let me see, the first term is 3, and the next term is 7, so the common difference d is 7 - 3, which is 4. Got that.\n\nNow, I remember there's a formula for the sum of the first n terms of an arithmetic sequence. I think it's S_n equals n times (a₁ plus a_n) divided by 2. Yeah, that sounds right. So S_n = n(a₁ + a_n)/2.\n\nBut wait, I need to know the 20th term, a_20, to use this formula. Since it's an arithmetic sequence, the nth term can be found using a_n = a₁ + (n - 1)d. So for the 20th term, n is 20, a₁ is 3, and d is 4. Plugging those in, a_20 = 3 + (20 - 1)*4. Let me calculate that: 19 times 4 is 76, so 3 + 76 is 79. Okay, so a_20 is 79.\n\nNow, going back to the sum formula, S_20 = 20*(3 + 79)/2. Let me compute the numerator first: 3 + 79 is 82. Then, 20 times 82 is 1640. Dividing that by 2 gives me 820. So the sum of the first 20 terms is 820. That matches the reference solution, so I think I did it right.\n\nWait, let me double-check the calculations. Common difference is 4, correct. a_20 is 3 + 19*4. 19*4 is 76, plus 3 is 79. Then, sum formula: 20*(3 + 79)/2. 3 + 79 is 82, times 20 is 1640, divided by 2 is 820. Yep, that's consistent. I think I've got it.\n</think>\n\nIdentify the formula for the sum of the first n terms of an arithmetic sequence: Sₙ = n(a₁ + aₙ)/2.\n\nCalculate the 20th term (a₂₀) using the formula for the nth term of an arithmetic sequence: aₙ = a₁ + (n - 1)d.\n\nPlug into the formula: S₂₀ = 20(3 + 79)/2.\n\nSimplify: 20 × 82 / 2 = 820.\n\nFinal Answer: 820"
+  },
+  {
+    "problem_id": "prob_10",
+    "problem": "Solve for x: e^{2x} − 5e^{x} + 6 = 0.",
+    "original_solution": "x = ln(2) or x = ln(3).",
+    "original_solution_steps": [
+      "Let y = e^x → y² − 5y + 6 = 0 → y = 2 or 3 → x = ln(2), ln(3)"
+    ],
+    "teacher_style_solution": [
+      "Let y = e^x. Substitute into the equation:",
+      "y² − 5y + 6 = 0",
+      "Factor the quadratic equation:",
+      "(y - 2)(y - 3) = 0",
+      "Set each factor equal to zero:",
+      "y = 2 or y = 3",
+      "Since y = e^x, solve for x:",
+      "For y = 2: e^x = 2 → x = ln(2)",
+      "For y = 3: e^x = 3 → x = ln(3)"
+    ],
+    "teacher_style_final_answer": "x = ln(2) or x = ln(3)",
+    "answer_check_status": "PASS",
+    "answer_check_method": "ref:last_step_eq_extract|cmp:numeric_match",
+    "reasoning_qc_status": "PASS",
+    "_benchmark_reference_answer_used": "ln(2), ln(3)",
+    "_reasoning_qc_details": {
+      "n_steps": 9,
+      "has_min_2_steps": true,
+      "contains_step_label": false,
+      "no_step_label": true,
+      "contains_latex_dollar": false,
+      "contains_latex_cmd": false,
+      "no_latex": true,
+      "has_final_answer": true,
+      "not_empty": true
+    },
+    "_raw_teacher_output": "Alright, so I have this equation to solve: e^{2x} - 5e^x + 6 = 0. Hmm, okay, I remember that when dealing with exponential equations, substitution can be really helpful. Let me try that.\n\nFirst, I'll let y equal e^x. That makes sense because e^{2x} is just (e^x)^2, which would be y squared. So substituting, the equation becomes y² - 5y + 6 = 0. Cool, that's a quadratic in terms of y.\n\nNow, I need to solve this quadratic equation. I can factor it, right? Let me see, I need two numbers that multiply to 6 and add up to -5. Hmm, -2 and -3. Yeah, that works because (-2) * (-3) = 6 and (-2) + (-3) = -5. So, the equation factors to (y - 2)(y - 3) = 0.\n\nSetting each factor equal to zero gives me y = 2 and y = 3. But remember, y was a substitution for e^x. So, I need to solve for x in each case.\n\nStarting with y = 2: Since y = e^x, that means e^x = 2. To solve for x, I take the natural logarithm of both sides. So, x = ln(2). That's straightforward.\n\nNext, y = 3: Similarly, e^x = 3. Taking the natural logarithm again, x = ln(3). That makes sense.\n\nSo, the solutions are x = ln(2) and x = ln(3). Let me double-check to make sure I didn't make any mistakes. Plugging x = ln(2) back into the original equation: e^{2*ln(2)} = (e^{ln(2)})^2 = 2² = 4. Then, 4 - 5*2 + 6 = 4 - 10 + 6 = 0. Yep, that works. Similarly, for x = ln(3): e^{2*ln(3)} = 3² = 9. Then, 9 - 5*3 + 6 = 9 - 15 + 6 = 0. That also checks out.\n\nI think I've got it right. The solutions are indeed ln(2) and ln(3).\n</think>\n\nLet y = e^x. Substitute into the equation:\n\ny² − 5y + 6 = 0\n\nFactor the quadratic equation:\n\n(y - 2)(y - 3) = 0\n\nSet each factor equal to zero:\n\ny = 2 or y = 3\n\nSince y = e^x, solve for x:\n\nFor y = 2: e^x = 2 → x = ln(2)\n\nFor y = 3: e^x = 3 → x = ln(3)\n\nFinal Answer: x = ln(2) or x = ln(3)"
+  }
+]
